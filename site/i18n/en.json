@@ -255,7 +255,7 @@
       "checked": "2026-11-25",
       "checkedFor": "Placement above or below the advice",
       "whatDated": "Dates for school year 2026-27. They are set again every year.",
-      "afterSignup": "After the sign-up week, placements start from 1 April 2027, and the secondary school decides on admission by 12 May 2027. In some regions registration can open earlier, but only with a final advice, and it gives no advantage.",
+      "afterSignup": "After the sign-up week, placements start from 1 April 2027, and the secondary school decides on admission within 6 weeks of registration, by 12 May 2027 at the latest. In some regions registration can open earlier, but only with a final advice, and it gives no advantage.",
       "note2": {
         "title": "The advice is not the final word",
         "text": "The school advice is the starting point. Since the 2014-15 school year a secondary school must base admission on it, and in practice it places your child at least at that level. The main way up is the doorstroomtoets: if the result is higher than the advice, the primary school normally raises the advice, and it must explain why if it does not. Some secondary schools place a child above the advice, but the law gives you no right to this, so ask and explain why. Some schools start with a mixed first year, such as havo and vwo, which keeps options open. Moving up later is possible too. A vmbo-t (mavo) advice does not rule out vwo: a higher test result can raise the advice, a school may choose to place your child higher, or your child can stack levels (a vmbo-t diploma with one extra subject from the allowed list gives the right to havo 4, and a havo diploma the right to vwo 5). Even from vmbo, each step up has an official route, up to a PhD. People have done it. See the whole system page for the routes."
@@ -277,7 +277,7 @@
       "age": "12 to 13",
       "unit": "year 1",
       "what": [
-        "Year 1 usually lasts one year, sometimes two. Many schools combine at least two levels in one class, for example vmbo-t with havo, or havo with vwo. Some schools are single-level and start in one level directly.",
+        "The length of year 1 is set by the school, so ask how long the levels stay combined. Many schools combine at least two levels in one class, for example vmbo-t with havo, or havo with vwo. Some schools are single-level and start in one level directly.",
         "vwo comes in two forms, atheneum and gymnasium. Both lead to the same vwo diploma level and to university admission. A gymnasium also teaches Latin and Greek. A categorical gymnasium is a school with only gymnasium classes. Some schools also offer a technasium or a bilingual (tto) stream.",
         "Some schools offer the International Baccalaureate Middle Years Programme (MYP) in the lower years. It takes 5 years and ends in an MYP certificate. Ask the school how it fits with the Dutch levels and who can join."
       ],
@@ -342,15 +342,15 @@
     },
     "newc": {
       "when": "First, until the school decides your child is ready",
-      "age": "any age from 4",
+      "age": "from age 4 (compulsory from 5)",
       "unit": "no fixed length",
       "young": {
         "title": "Newcomer class in primary school",
-        "what": "Both exist: a special language class (schakelklas) for children who just arrived, and a regular class with extra Dutch lessons. Ask the school which it offers. A school board can open a temporary newcomer provision with the minister's permission. A child can be enrolled there for at most 2 years in total."
+        "what": "Both exist: a special language class (schakelklas) for children who just arrived, and a regular class with extra Dutch lessons. Ask the school which it offers. A school board can open a temporary newcomer provision with the minister's permission, which is only given in an emergency. A child can be enrolled there for at most 2 years in total. Schools get extra funding for a newcomer in the first two years, and municipalities and school boards must meet at least once a year to arrange newcomer education."
       },
       "old": {
         "title": "Newcomer class in secondary school (ISK)",
-        "what": "A special class at a regular secondary school for recently arrived pupils who speak little or no Dutch. Lessons are mainly Dutch, plus other subjects that prepare pupils for regular classes and for regular secondary or mbo education. There is no official national length. Pupils move on to regular secondary school or mbo when the school decides they are ready."
+        "what": "A special class at a regular secondary school for recently arrived pupils who speak little or no Dutch. Lessons are mainly Dutch, plus other subjects that prepare pupils for regular classes and for regular secondary or mbo education. There is no official national length stated for the ISK, so ask the school. Pupils move on to regular secondary school or mbo when the school decides they are ready."
       },
       "todo": [
         "Ask your municipality, a reception location or the nearest school where places exist.",
@@ -972,7 +972,7 @@
     },
     "test": {
       "title": "End-of-primary test (doorstroomtoets)",
-      "expl": "In group 8 almost every child takes an end-of-primary test (doorstroomtoets). A few groups do not have to, for example children who have been in the Netherlands for four years or less and do not yet speak enough Dutch. Many parents still call it the Cito test. Schools choose from a list of approved tests, and the list changes by school year. For 2026-27 it has five: Dia, IEP, Leerling in beeld (Cito), Route 8 and the government's own DOE test. Each test has its own scale: an average of, for example, 177 on one test and 405 on another says nothing about which school did better. Compare a school's average only with the national average for the same test, shown below. The average is context for the school advice, not a grade for the school.",
+      "expl": "In group 8 almost every child takes an end-of-primary test (doorstroomtoets). A few groups do not have to: children who have been in the Netherlands for four years or less and do not yet speak enough Dutch, children with an IQ below 75, and some pupils heading to special secondary education. The school board decides this in consultation with you. Many parents still call it the Cito test. The test is a school duty, not an exam: pupils cannot pass or fail it. Schools choose from a list of approved tests (the government's own DOE test is free for funded schools), and the list changes by school year. For 2026-27 it has five: Dia, IEP, Leerling in beeld (Cito), Route 8 and the government's own DOE test. Each test has its own scale: an average of, for example, 177 on one test and 405 on another says nothing about which school did better. Compare a school's average only with the national average for the same test, shown below. The average is context for the school advice, not a grade for the school.",
       "note": "Compare averages only between schools that used the same test.",
       "noAvg": "average not shown",
       "avg": "average score {v}",
@@ -1703,7 +1703,7 @@
             "q": "Is repeating a year normal, and who decides?",
             "blocks": [
               {
-                "p": "The school decides whether a child moves up or repeats a year. The law does not say when a child must repeat a year. The school guide describes how each school handles it. The school must tell you if your child repeats a year. If you disagree, you can object through the school's complaints procedure."
+                "p": "The school decides whether a child moves up or repeats a year. The law does not say when a child must repeat a year. In secondary education, a pupil may as a rule not stay more than 1 year in the same class. The school guide describes how each school handles it. The school must tell you if your child repeats a year. If you disagree, you can object through the school's complaints procedure."
               },
               {
                 "ul": [
@@ -2078,6 +2078,9 @@
               },
               {
                 "p": "Since a law that took effect on 1 August 2021, a school may not exclude your child from activities because you did not pay, and may not give your child a free replacement activity instead (Kamerstuk 35063 nr 15). The school guide must say that the contribution is voluntary and that not paying does not lead to exclusion (Wet op het primair onderwijs, article 13, paragraph 1 e). Lunch supervision (overblijven) costs extra: the school sets the amount and the participation council must approve it."
+              },
+              {
+                "p": "In secondary education, many textbooks and learning materials are free for pupils. Parents still pay for items such as an atlas, dictionaries, a calculator, a planner, gym clothes, tools and stationery. A laptop is not free learning material: the school cannot require one, and must offer an equivalent alternative if you cannot pay."
               },
               {
                 "p": "If a school asks you to pay as if it were compulsory, point to the school guide and the Rijksoverheid information. You can also contact the parent members of the participation council (MR), Ouders & Onderwijs (088 605 0101, free) or the Inspectie (088 669 6060, weekdays 9.00 to 16.30)."
