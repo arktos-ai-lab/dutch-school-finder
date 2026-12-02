@@ -1731,6 +1731,9 @@ class Build:
         (out / ".nojekyll").write_text("", encoding="utf8")
         if (SITE / "CNAME").is_file():
             shutil.copy2(SITE / "CNAME", out / "CNAME")
+        for f in SITE.glob("*.txt"):          # IndexNow key file (<32 hex>.txt), public by design
+            if re.fullmatch(r"[0-9a-f]{32}\.txt", f.name):
+                shutil.copy2(f, out / f.name)
         self.favicon_ico()
 
         # municipalities
