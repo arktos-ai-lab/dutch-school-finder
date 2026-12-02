@@ -25,6 +25,13 @@ jobs:
         run: python -I build/prerender.py
       - name: Check generated site (sample)
         run: python -I build/check_site.py --sample 300
+      - name: Save the live sitemaps (before this deploy) for IndexNow
+        continue-on-error: true
+        run: |
+          mkdir -p /tmp/old
+          for f in sitemap.xml sitemap-pages.xml sitemap-schools.xml sitemap-municipalities.xml; do
+            curl -sf "https://dutchschoolguide.com/$f" -o "/tmp/old/$f" || rm -f "/tmp/old/$f"
+          done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -44,3 +51,8 @@ jobs:
         uses: actions/deploy-pages@v4
         with:
           timeout: 1800000
+      # Tell Bing, Yandex, Naver, Seznam and Yep which pages are new or changed (sitemap lastmod). Never fails the job.
+      - name: IndexNow
+        if: steps.deployment.outcome == 'success' || steps.deployment_retry.outcome == 'success'
+        continue-on-error: true
+        run: python -I build/indexnow_ci.py --old /tmp/old --new _site --host dutchschoolguide.com --key a3147f8bbe5c4c24a08757001fc05bd1
