@@ -100,6 +100,6 @@ host, so on the project URL (`...github.io/dutch-school-finder/`) it has no effe
 Not affiliated with DUO, CBS, Kadaster, PDOK or Scholen op de kaart. No data from Scholen op de kaart is
 used; the site only links to its search.
 
-Code: MIT licence. Author: Ernst van Gassen, Arktos AI Lab.
+Licences: code PolyForm Noncommercial 1.0.0, text, design and our own compiled data CC BY-NC-SA 4.0, open source data under its publishers' licences (above). Details and what that means: `LICENSE.md`. Author: Ernst van Gassen, Arktos AI Lab.
 
 The 2025 prototype (FastAPI + React) is kept on the `archive-2025` branch.
